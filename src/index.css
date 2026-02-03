@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* OpenAI-style background */
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      1200px 800px at 0% 50%,
+      rgba(59, 130, 246, 0.18),
+      transparent 60%
+    ),
+    radial-gradient(
+      1200px 800px at 100% 50%,
+      rgba(37, 99, 235, 0.18),
+      transparent 60%
+    ),
+    #020617; /* slate-950 */
+}
